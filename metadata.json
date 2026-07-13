@@ -1,0 +1,6 @@
+{
+  "name": "EduGenie",
+  "description": "Google Gemini Powered Learning Assistant for students, self-learners, and educators featuring QA, Concept Explanation, Quizzes, Summaries, and Personalized Learning Paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
